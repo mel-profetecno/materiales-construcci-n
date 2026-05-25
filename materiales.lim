@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="utf-8"?>
+<lim version="5.6.4">
+    <config>
+        <recursos>fotos</recursos>
+        <idioma>0</idioma>
+        <licencia>Creative Commons</licencia>
+        <corfondo>F5F3AF</corfondo>
+        <cormensaxes>000000</cormensaxes>
+        <cortexto>000000</cortexto>
+        <titulo>Materiales</titulo>
+        <autor>Melchor Hermosilla Checa</autor>
+        <informe>1</informe>
+        <botonson>1</botonson>
+        <maximizar>1</maximizar>
+        <desordenar>0</desordenar>
+        <correcto son="" modo="1" >CORRECTO</correcto>
+        <incorrecto son="" modo="1" >INCORRECTO</incorrecto>
+    </config>
+    <libro>
+        <paxina id="1" >
+              <tipo>19</tipo>
+              <cabeceira>Definición</cabeceira>
+              <pe>Selecciona las letras que forman las palabras que buscamos</pe>
+              <imaxe>01materias_primas.png</imaxe>
+              <texto><![CDATA[Aquellos recursos naturales a partir de los cuales obtenemos los materiales que empleamos en la actividad técnica (en plural)]]></texto>
+              <resp texto="">Materias primas</resp>
+              <modo>0</modo>
+              <forma>0</forma>
+        </paxina>
+        <paxina id="2" >
+              <tipo>46</tipo>
+              <cabeceira>Materias primas</cabeceira>
+              <pe>Une cada materia prima con los productos que se obtienen de ellas</pe>
+              <etiqueta texto="Metales, vidrios, cerámica, cemento,..."  posy="3">Aire</etiqueta>
+              <etiqueta texto="Butano, gasolina, gasoil, plásticos,..."  posy="5">Agua</etiqueta>
+              <etiqueta texto="Nitrógeno que se usa para fabricar otros productos"  posy="1">Rocas y minerales</etiqueta>
+              <etiqueta texto="Grasa, seda, lana, cuero, cera, comida,..."  posy="2">Petroleo y gas natural</etiqueta>
+              <etiqueta texto="Alimentos, bebidas, hormigón, papel, ..."  posy="6">Vegetales</etiqueta>
+              <etiqueta texto="Madera, fibras, resinas, aceites, pigmentos, farmacos,..."  posy="4">Animales</etiqueta>
+        </paxina>
+        <paxina id="3" >
+              <tipo>47</tipo>
+              <cabeceira>Clasificación de las materias primas según su origen</cabeceira>
+              <pe>Arrastra cada material al grupo que le corresponde</pe>
+              <caixa1>Origen animal,Origen vegetal,Origen mineral</caixa1>
+              <nome caixa="1">Lana</nome>
+              <nome caixa="1">Marfil</nome>
+              <nome caixa="2">Madera</nome>
+              <nome caixa="2">Lino</nome>
+              <nome caixa="3">Arena</nome>
+              <nome caixa="3">Mármol</nome>
+        </paxina>
+        <paxina id="4" >
+              <tipo>35</tipo>
+              <cabeceira>Proceso de fabricación de un jersey de lana</cabeceira>
+              <pe>Ordena los pasos de fabricación de un jersey de lana</pe>
+              <forma>0</forma>
+              <completa>01oveja.jpg</completa>
+              <completa>01esquilar.jpg</completa>
+              <completa>01lavado.jpg</completa>
+              <completa>01ovillos.jpg</completa>
+              <completa>01tricotosa.jpg</completa>
+        </paxina>
+        <paxina id="5" >
+              <tipo>1</tipo>
+              <cabeceira>Propiedades ópticas</cabeceira>
+              <pe>Marca el tipo de material de la foto</pe>
+              <imaxe>02traslcido.jpg</imaxe>
+              <texto>Los materiales se pueden clasificar según esu comportamiento en presencia de la luz</texto>
+              <resp texto="" valor="1">Material traslúcido</resp>
+              <resp texto="" valor="0">Material opaco</resp>
+              <resp texto="" valor="0">Material transparente</resp>
+        </paxina>
+        <paxina id="6" >
+              <tipo>1</tipo>
+              <cabeceira>Propiedades ópticas</cabeceira>
+              <pe>Marca el tipo de material de la foto</pe>
+              <imaxe>04ceramica.png</imaxe>
+              <texto>Los materiales se pueden clasificar según esu comportamiento en presencia de la luz</texto>
+              <resp texto="" valor="0">Material traslúcido</resp>
+              <resp texto="" valor="1">Material opaco</resp>
+              <resp texto="" valor="0">Material transparente</resp>
+        </paxina>
+        <paxina id="7" >
+              <tipo>1</tipo>
+              <cabeceira>Propiedades ópticas</cabeceira>
+              <pe>Marca el tipo de material de la foto</pe>
+              <imaxe>08meta.png</imaxe>
+              <texto>Los materiales se pueden clasificar según esu comportamiento en presencia de la luz</texto>
+              <resp texto="" valor="0">Material traslúcido</resp>
+              <resp texto="" valor="0">Material opaco</resp>
+              <resp texto="" valor="1">Material transparente</resp>
+        </paxina>
+        <paxina id="8" >
+              <tipo>24</tipo>
+              <cabeceira>Materiales conductores de la electricidad</cabeceira>
+              <pe>Indica en que 3 imágenes tenemos materiales conductores</pe>
+              <etiqueta imaxe="09clip.png" texto="">1</etiqueta>
+              <etiqueta imaxe="08vidrio.jpg" texto="">0</etiqueta>
+              <etiqueta imaxe="09encuadernador.png" texto="">1</etiqueta>
+              <etiqueta imaxe="09cable.png" texto="">1</etiqueta>
+              <etiqueta imaxe="05plasticos.png" texto="">0</etiqueta>
+              <etiqueta imaxe="08plastico.png" texto="">0</etiqueta>
+              <cfondo>83FE8C</cfondo>
+        </paxina>
+        <paxina id="9" >
+              <tipo>24</tipo>
+              <cabeceira>Materiales conductores del calor</cabeceira>
+              <pe>Indica en que 3 imágenes tenemos materiales conductores del calor</pe>
+              <etiqueta imaxe="04ceramica.png" texto="">0</etiqueta>
+              <etiqueta imaxe="10cazo.png" texto="">1</etiqueta>
+              <etiqueta imaxe="10parrilla.jpg" texto="">1</etiqueta>
+              <etiqueta imaxe="03piedra.jpg" texto="">0</etiqueta>
+              <etiqueta imaxe="05plasticos.png" texto="">0</etiqueta>
+              <etiqueta imaxe="10radiador.png" texto="">1</etiqueta>
+              <cfondo>83FE8C</cfondo>
+        </paxina>
+        <paxina id="10" >
+              <tipo>24</tipo>
+              <cabeceira>Materiales resistentes a la corrosión</cabeceira>
+              <pe>Indica en que 3 imágenes tenemos materiales resistentes a la corrosión</pe>
+              <etiqueta imaxe="11hierro.jpg" texto="">0</etiqueta>
+              <etiqueta imaxe="11llanta.png" texto="">1</etiqueta>
+              <etiqueta imaxe="11hierro2.jpg" texto="">0</etiqueta>
+              <etiqueta imaxe="11aluminio.png" texto="">1</etiqueta>
+              <etiqueta imaxe="11hierro3.jpg" texto="">0</etiqueta>
+              <etiqueta imaxe="10cazo.png" texto="">1</etiqueta>
+              <cfondo>83FE8C</cfondo>
+        </paxina>
+        <paxina id="11" >
+              <tipo>46</tipo>
+              <cabeceira>Propiedades mecánicas</cabeceira>
+              <pe>Une cada propiedad con su definición</pe>
+              <etiqueta texto="Resistencia del material a romperse cuando se golpea o deforma."  posy="2">Elasticidad</etiqueta>
+              <etiqueta texto="Capacidad de recuperar la forma por sí solo, si se estira, retuerce o se comprime."  posy="6">Flexibilidad</etiqueta>
+              <etiqueta texto="Resistencia de un material a ser rayado o cortado."  posy="1">Tenacidad o Resiliencia</etiqueta>
+              <etiqueta texto="Poca resistencia a romperse cuando se golpea o deforma."  posy="3">Dureza</etiqueta>
+              <etiqueta texto="No tener capacidad de recuperar la forma."  posy="5">Plasticidad</etiqueta>
+              <etiqueta texto="Capacidad de doblarse fácilmente sin romperse."  posy="4">Fragilidad</etiqueta>
+        </paxina>
+        <paxina id="12" >
+              <tipo>13</tipo>
+              <cabeceira>Propiedades mecánicas 2</cabeceira>
+              <pe>Relaciona cada propiedad con su opuesta</pe>
+              <unir texto="Elasticidad">Plasticidad</unir>
+              <unir texto="Flexibilidad">Rigidez</unir>
+              <unir texto="Tenacidad-Resiliencia">Fragilidad</unir>
+              <unir texto="Dureza">Blandura</unir>
+        </paxina>
+        <paxina id="13" >
+              <tipo>7</tipo>
+              <cabeceira>Materiales elásticos y plásticos</cabeceira>
+              <pe>Arrastra las imágenes a la caja que le corresponde</pe>
+              <caixa1>Materiales elásticos</caixa1>
+              <caixa2>Materiales plásticos</caixa2>
+              <mini caixa="2">14arcilla.jpg</mini>
+              <mini caixa="1">14goma.jpg</mini>
+              <mini caixa="2">14masa.jpg</mini>
+              <mini caixa="1">14muelle.jpg</mini>
+              <mini caixa="1">14neumatico.jpg</mini>
+              <mini caixa="2">14plastilina.jpg</mini>
+              <cfondo>FFFF80</cfondo>
+              <cadro></cadro>
+              <modo></modo>
+        </paxina>
+        <paxina id="14" >
+              <tipo>7</tipo>
+              <cabeceira>Materiales flexibles y rígidos</cabeceira>
+              <pe>Arrastra las imágenes a la caja que le corresponde</pe>
+              <caixa1>Materiales flexibles</caixa1>
+              <caixa2>Materiales rígidos</caixa2>
+              <mini caixa="1">15cable.jpg</mini>
+              <mini caixa="2">15casco.jpg</mini>
+              <mini caixa="2">15copa.jpg</mini>
+              <mini caixa="1">15papel.jpg</mini>
+              <mini caixa="1">15tela.jpg</mini>
+              <mini caixa="2">15tuerca.jpg</mini>
+              <cfondo>FFFF80</cfondo>
+              <cadro></cadro>
+              <modo></modo>
+        </paxina>
+        <paxina id="15" >
+              <tipo>7</tipo>
+              <cabeceira>Materiales tenaces y frágiles</cabeceira>
+              <pe>Arrastra las imágenes a la caja que le corresponde</pe>
+              <caixa1>Materiales tenaces</caixa1>
+              <caixa2>Materiales frágiles</caixa2>
+              <mini caixa="2">04ceramica.png</mini>
+              <mini caixa="1">15casco.jpg</mini>
+              <mini caixa="2">15copa.jpg</mini>
+              <mini caixa="2">16bombilla.jpg</mini>
+              <mini caixa="1">11llanta.png</mini>
+              <mini caixa="1">15tuerca.jpg</mini>
+              <cfondo>FFFF80</cfondo>
+              <cadro></cadro>
+              <modo></modo>
+        </paxina>
+        <paxina id="16" >
+              <tipo>46</tipo>
+              <cabeceira>Propiedades ecológicas</cabeceira>
+              <etiqueta texto="Biodegradable"  posy="3">Materiales que se pueden reutilizar</etiqueta>
+              <etiqueta texto="Renovables"  posy="1">Materiales que pueden descomponerse de forma natural</etiqueta>
+              <etiqueta texto="Reciclables"  posy="4">Materiales que son nocivos para el medio ambiente.</etiqueta>
+              <etiqueta texto="Tóxicos"  posy="2">Materiales que se producen de forma natural por lo que un uso racional no los agota</etiqueta>
+        </paxina>
+        <paxina id="17" >
+              <tipo>47</tipo>
+              <cabeceira>Formas comerciales de los materiales</cabeceira>
+              <pe>Arrastra cada material al grupo que le corresponde</pe>
+              <caixa1>Cerámicos,Textiles,Plásticos</caixa1>
+              <nome caixa="1">Ladrillos</nome>
+              <nome caixa="1">Baldosas</nome>
+              <nome caixa="2">Hilo</nome>
+              <nome caixa="2">Tela</nome>
+              <nome caixa="3">Espuma</nome>
+              <nome caixa="3">Lámina</nome>
+        </paxina>
+        <paxina id="18" >
+              <tipo>46</tipo>
+              <cabeceira>Clasificación de los materiales de uso técnico</cabeceira>
+              <pe>Une cada tipo de material con el producto que corresponde</pe>
+              <etiqueta texto="Tijeras"  posy="2">Madera</etiqueta>
+              <etiqueta texto="Armario"  posy="6">Plásticos</etiqueta>
+              <etiqueta texto="Baldosa de marmol"  posy="1">Metales y aleaciones</etiqueta>
+              <etiqueta texto="Camiseta"  posy="3">Materiales pétreos</etiqueta>
+              <etiqueta texto="Botijo"  posy="5">Materiales cerámicos</etiqueta>
+              <etiqueta texto="Botella de refresco"  posy="4">Materiales textiles</etiqueta>
+        </paxina>
+        <paxina id="19" >
+              <tipo>3</tipo>
+              <cabeceira>Materials in english</cabeceira>
+              <pe>Resuelve el puzzle</pe>
+              <imaxe>17materials.jpg</imaxe>
+              <filas>3</filas>
+              <columnas>4</columnas>
+              <reixa>1</reixa>
+            <forma>1</forma>
+        </paxina>
+        <paxina id="20" >
+              <tipo>4</tipo>
+              <cabeceira>Propiedades de los materiales</cabeceira>
+              <pe>Busca las propiedades de los materiales en la sopa</pe>
+              <modo>1</modo>
+              <sopa enun="Capaz de recuperar la forma si se estira">elástico</sopa>
+              <sopa enun="Capacidad de doblarse sin romperse">flexible</sopa>
+              <sopa enun="Resistente a romperse cuando se golpea">tenaz</sopa>
+              <sopa enun="Resistente a ser rayado">duro</sopa>
+              <sopa enun="No se puede doblar">rígido</sopa>
+              <sopa enun="Todos los productos">materiales</sopa>
+              <sopa enun="No recupera la forma al estirarse">plástico</sopa>
+              <sopa enun="Poca resistencia a rayarse o cortarse">blando</sopa>
+              <enunciado>1</enunciado>
+              <colorea>1</colorea>
+              <cadro>1</cadro>
+        </paxina>
+    </libro>
+</lim>
